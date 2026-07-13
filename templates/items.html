@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>My book list</h1>
+    <p>I recommend next books:</p>
+    
+    <ul>
+        {% for book in books_list %}
+            <li>
+                <strong>{{ book.title }}</strong> — {{ book.author }}
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}
